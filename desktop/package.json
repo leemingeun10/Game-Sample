@@ -1,0 +1,31 @@
+{
+  "name": "sample-game",
+  "productName": "SAMPLE",
+  "version": "1.0.0",
+  "description": "SAMPLE - PROJECT G",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "web": "node scripts/build-web.mjs",
+    "start": "npm run web && electron .",
+    "dist": "npm run web && electron-builder --win zip dir"
+  },
+  "dependencies": {
+    "steamworks.js": "^0.4.0"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0",
+    "esbuild": "^0.25.0"
+  },
+  "build": {
+    "appId": "com.projectg.sample",
+    "productName": "SAMPLE",
+    "asar": true,
+    "asarUnpack": ["node_modules/steamworks.js/**"],
+    "files": ["main.js", "preload.js", "app/**/*", "node_modules/steamworks.js/**/*"],
+    "extraFiles": [{ "from": "steam_appid.txt", "to": "steam_appid.txt" }],
+    "directories": { "output": "dist" },
+    "win": { "target": ["zip"] }
+  }
+}

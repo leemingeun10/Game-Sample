@@ -1,0 +1,11 @@
+name = "sample-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sample-db"
+database_id = "여기에_d1_create_결과의_database_id_붙여넣기"
+
+[vars]
+MAX_SCORE = "100000"   # 이보다 큰 점수는 거부 (부정 방지 1차)

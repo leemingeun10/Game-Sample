@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>SAMPLE</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="hud"></div>
+<div id="games"></div>
+<div id="msg"></div><div id="credits"></div><div id="pc"><div class="scr" id="pcScr"></div></div>
+<div id="overlay"></div>
+<div id="insp"></div><div id="held"><button id="heldBtn">칼 내려놓기</button></div><div id="plan"></div><div id="cheat"></div><div id="fade"></div><div id="endTxt"></div>
+<div id="card"><div class="c" id="cardBox"></div></div>
+<div id="tut"><div class="box" id="tutBox"></div></div>
+<div class="lid" id="lidT"></div><div class="lid" id="lidB"></div><div id="sleepTxt">6시간 후…</div>
+<div id="tablet"><div class="pad" id="tabletPad"></div></div>
+<div id="menu"></div>
+<script src="vendor/three.min.js"></script>
+<!-- 테스트 로더: 주소에 test=1이 있을 때만 dev/test.js를 읽음. 출시 빌드에서는 이 줄과 dev 폴더를 뺀다 -->
+<script>if (/[?&]test=1(&|$)/.test(location.search)) document.write('<script src="dev/test.js"><\/script>');</script>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/music.js"></script>
+<script src="js/glb.js"></script>
+<script src="js/mimic.js"></script>
+<script src="js/pixdata.js"></script>
+<script src="js/pixel.js"></script>
+<script src="js/games/dodge.js"></script>
+<script src="js/games/duel.js"></script>
+<script src="js/games/race.js"></script>
+<script src="js/games/rpg.js"></script>
+<script src="js/games/final.js"></script>
+<script src="js/room.js"></script>
+<script src="js/life.js"></script>
+<script src="js/items.js"></script>
+<script src="js/endings.js"></script>
+<script src="js/net.js"></script>
+<script src="js/save.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
