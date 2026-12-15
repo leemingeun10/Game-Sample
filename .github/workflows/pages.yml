@@ -1,4 +1,4 @@
-# game/ 폴더를 GitHub Pages로 배포 → https://leemingeun10.github.io/game-sample/
+# game/ 폴더를 GitHub Pages로 배포 → https://leemingeun10.github.io/Game-Sample/
 # 최초 1회: 저장소 Settings → Pages → Source 를 "GitHub Actions" 로 설정
 name: Deploy game to GitHub Pages
 on:

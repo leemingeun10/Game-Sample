@@ -14,8 +14,8 @@ AI가 만든 인간 샘플들은 각자 작은 박스 안에서 살아갑니다.
 ## ▶ 바로 플레이
 | 버전 | 링크 |
 |---|---|
-| **일반판** | https://leemingeun10.github.io/game-sample/ |
-| **테스트판** (해킹 특전 전부 해금 · 3게임 LV10 → 마지막 테스트 바로 진행) | https://leemingeun10.github.io/game-sample/index_demo.html |
+| **일반판** | https://leemingeun10.github.io/Game-Sample/ |
+| **테스트판** (해킹 특전 전부 해금 · 3게임 LV10 → 마지막 테스트 바로 진행) | https://leemingeun10.github.io/Game-Sample/index_demo.html |
 
 - PC 브라우저(Chrome·Edge) 권장. 게임 밖 조작은 클릭, 미니게임은 WASD / 방향키, 일시정지는 Esc
 - 진행은 브라우저에 자동 저장되고, 엔딩 화면에서 전체 순위를 확인할 수 있습니다.
