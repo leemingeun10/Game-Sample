@@ -8,8 +8,17 @@ AI가 만든 인간 샘플들은 각자 작은 박스 안에서 살아갑니다.
 |---|---|
 | 기간 | 2026.12.05 ~ |
 | 형태 | 1인 (기획·설계 전부, 구현은 Claude와 함께) |
-| 기술 | JavaScript, Three.js, Canvas 2D, Web Audio, Electron, steamworks.js, Cloudflare Workers + D1, Meshy AI |
-| 플랫폼 | 웹, Windows (Steam 출시 준비 중, 본편 $0.99) |
+| 기술 | JavaScript, Three.js, Canvas 2D, Web Audio, Electron, Cloudflare Workers + D1, Meshy AI |
+| 플랫폼 | 웹(브라우저에서 바로 플레이), Windows 데스크톱(Electron) |
+
+## ▶ 바로 플레이
+| 버전 | 링크 |
+|---|---|
+| **일반판** | https://leemingeun10.github.io/game-sample/ |
+| **테스트판** (해킹 특전 전부 해금 · 3게임 LV10 → 마지막 테스트 바로 진행) | https://leemingeun10.github.io/game-sample/index_demo.html |
+
+- PC 브라우저(Chrome·Edge) 권장. 게임 밖 조작은 클릭, 미니게임은 WASD / 방향키, 일시정지는 Esc
+- 진행은 브라우저에 자동 저장되고, 엔딩 화면에서 전체 순위를 확인할 수 있습니다.
 
 ---
 
@@ -117,7 +126,7 @@ AI가 만든 인간 샘플들은 각자 작은 박스 안에서 살아갑니다.
 | `game/js/config.js` | 모든 밸런스 숫자(CONFIG)를 한 곳에 모아 둠 |
 | `game/js/games/` | 미니게임(`dodge` · `duel` · `race` · `rpg` · `final`). 각각 `GAME_REG`에 make · step · draw로 등록 |
 | `game/dev/test.js` | 헤드리스 봇 플레이 테스트 |
-| `desktop/` | Electron 데스크톱(Steam) 빌드 |
+| `desktop/` | Electron 데스크톱(Windows) 빌드 |
 | `backend/` | 랭킹 서버 (Cloudflare Workers + D1) |
 | `docs/` | 제작 기획서(버전별 변경 기록), 서버 연결 가이드 |
 

@@ -71,7 +71,7 @@ rank 형식: `{label:"ERROR"}` 탈출 / `{top:12.3}` 상위 % / `{place:1, lv11:
 - 부정 방지 1차: 점수 상한 100,000 / 남의 번호로 등록 불가 / 한 플레이어 1분 3회 발급 제한 / 결과는 한 번만 등록.
 - 순위 %는 **등록하는 순간의 값**. 나중에 다시 보면 `/rank` 로 새로 계산.
 
-## 9. Steam 붙일 때 (출시 직전)
+## 9. Steam 붙일 때 (보류 — 2026-12-14 Steam 출시 계획 보류, 참고용으로 남김)
 - 게임을 Electron 으로 감싸고 `steamworks.js` 로 SteamID·인증 티켓을 받음.
 - 지금 `player` 는 기기마다 무작위 ID → Steam 연동 후 SteamID 로 교체.
 - 티켓 검증(진짜 Steam 계정인지)은 Steamworks 가입 후 받는 **Publisher Web API 키**가 필요. 키는 `wrangler secret put STEAM_KEY` 로 넣고 코드에 검증 단계를 추가하면 됨(가입 후 추가 작업).
